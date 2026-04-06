@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Who filed the Shreya Singhal case?",
+    "expected_answer": "Shreya Singhal, a law student, filed the case."
+  },
+  {
+    "question": "What was Section 66A about?",
+    "expected_answer": "Section 66A criminalized sending offensive messages online."
+  },
+  {
+    "question": "What punishment did Section 66A provide?",
+    "expected_answer": "It provided imprisonment up to three years and a fine."
+  },
+  {
+    "question": "Which constitutional right was violated?",
+    "expected_answer": "Article 19(1)(a) freedom of speech and expression."
+  },
+  {
+    "question": "Why was Section 66A criticized?",
+    "expected_answer": "Because it used vague and undefined terms leading to misuse."
+  },
+  {
+    "question": "What did the Supreme Court decide?",
+    "expected_answer": "The Supreme Court struck down Section 66A as unconstitutional."
+  },
+  {
+    "question": "What is vagueness in law?",
+    "expected_answer": "It refers to unclear definitions that allow arbitrary interpretation."
+  },
+  {
+    "question": "What is overbreadth?",
+    "expected_answer": "It is when a law restricts more speech than necessary."
+  },
+  {
+    "question": "What is chilling effect?",
+    "expected_answer": "It is discouragement of speech due to fear of legal consequences."
+  },
+  {
+    "question": "What did the government argue?",
+    "expected_answer": "The government argued the law was needed for public order and to prevent misuse of online platforms."
+  },
+  {
+    "question": "Why did the court strike down Section 66A?",
+    "expected_answer": "Because it was vague, overbroad and violated freedom of speech."
+  },
+  {
+    "question": "What is Article 19(2)?",
+    "expected_answer": "It allows reasonable restrictions on freedom of speech."
+  }
+]
