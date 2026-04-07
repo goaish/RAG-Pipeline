@@ -27,7 +27,7 @@ retriever = db.as_retriever(search_kwargs={"k": 3})
 from langchain_groq import ChatGroq
 
 llm = ChatGroq(
-    api_key=os.getenv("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"),
+    api_key=os.getenv("API_KEY"),
     model_name="llama3-70b-8192",
     temperature = 0
 )
